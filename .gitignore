@@ -1,0 +1,14 @@
+# 敏感文件（避免误传真实凭证）
+bambu_token.json
+wb_ledger.json
+*.key
+auth.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
